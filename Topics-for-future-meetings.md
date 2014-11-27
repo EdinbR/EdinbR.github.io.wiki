@@ -35,7 +35,7 @@
 	  * [umx](https://github.com/tbates/umx)
 	  * ?
         9. `data.table` vs. `dplyr`
-       10. Evolving R syntax (magrittr) and DSLs
-       11. Parallelisation
+        10. Evolving R syntax (magrittr) and DSLs
+        11. Parallelisation
           * [sprint](http://www.r-sprint.org/) (UoE)
           * Snow / MPI etc.
