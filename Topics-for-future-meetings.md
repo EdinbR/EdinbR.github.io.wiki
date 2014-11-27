@@ -42,3 +42,4 @@
           * Snow / MPI etc.
 	12. Testing and defensive programming in R e.g. testthat
 	13. Speeding up R bottlenecks with Rcpp
+	14. Rocker (R + docker)
