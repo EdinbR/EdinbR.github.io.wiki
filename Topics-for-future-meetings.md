@@ -6,6 +6,7 @@
 	* **Marketing**: 31 followers of @EdinbR How to make that, say, 200?
 	  * Video the meetings and put on Youtube?
 	  * Combine with psych stats or other groups from time to time?
+          * 
 2. Potential Topics
 	1. [Package Development](http://t.co/UIJbU0IntP): Why should I do it?
 	  * Personal packages, devtools, github
@@ -17,9 +18,11 @@
 	2. Tips and tricks (could repeat this every 6 months)
 	  * New packages, e.g. [Rpushbullet](https://github.com/eddelbuettel/rpushbullet) + cmd line notifications from eddie to your mobile phone...
 	  * config files
+          * RStudio
 	3. Teaching with R
 	  * Opportunities for sharing? Redundancy?
 	  * Undergrad vs post-grad
+          * Data carpentry + materials
 	4. Presentations, graphics, publication graphics
 	  * [ggplot2](https://github.com/hadley/ggplot2)
 	  * [ggvis](https://github.com/rstudio/ggvis)
@@ -31,3 +34,8 @@
 	8. Local Packages
 	  * [umx](https://github.com/tbates/umx)
 	  * ?
+        9. `data.table` vs. `dplyr`
+       10. Evolving R syntax (magrittr) and DSLs
+       11. Parallelisation
+          * [sprint](http://www.r-sprint.org/) (UoE)
+          * Snow / MPI etc.
