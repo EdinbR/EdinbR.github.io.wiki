@@ -6,7 +6,7 @@
 	* **Marketing**: 31 followers of @EdinbR How to make that, say, 200?
 	  * Video the meetings and put on Youtube?
 	  * Combine with psych stats or other groups from time to time?
-          * 
+          *  
 2. Potential Topics
 	1. [Package Development](http://t.co/UIJbU0IntP): Why should I do it?
 	  * Personal packages, devtools, github
@@ -15,14 +15,15 @@
 	2. R in genetics
 	  * Handling massive data
 	  * [REML](http://www.r-bloggers.com/exercise-in-remlmixed-model)/[SEM](OpenMx)
+	  * Bioconductor
 	2. Tips and tricks (could repeat this every 6 months)
 	  * New packages, e.g. [Rpushbullet](https://github.com/eddelbuettel/rpushbullet) + cmd line notifications from eddie to your mobile phone...
 	  * config files
-          * RStudio
+	  * RStudio
 	3. Teaching with R
 	  * Opportunities for sharing? Redundancy?
 	  * Undergrad vs post-grad
-          * Data carpentry + materials
+	  * Data carpentry + materials
 	4. Presentations, graphics, publication graphics
 	  * [ggplot2](https://github.com/hadley/ggplot2)
 	  * [ggvis](https://github.com/rstudio/ggvis)
@@ -39,3 +40,5 @@
 	11. Parallelisation
           * [sprint](http://www.r-sprint.org/) (UoE)
           * Snow / MPI etc.
+	12. Testing and defensive programming in R e.g. testthat
+	13. Speeding up R bottlenecks with Rcpp
