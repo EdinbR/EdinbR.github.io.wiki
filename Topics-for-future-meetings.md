@@ -44,3 +44,7 @@
 	8. Evolving R syntax [magrittr](https://github.com/smbache/magrittr) and DSLs
 	9. Local Packages
 	  * [umx](https://github.com/tbates/umx)
+3. Potential sponsors and partners:
+  * [Revolution Analytics](http://www.revolutionanalytics.com/r-user-group-sponsorship-program) — now applied for, can't reach "matrix"-level terms before March deadline.
+  * [The Data Lab](http://www.thedatalab.com/)?
+  * [UoE Data science department](http://www.ed.ac.uk/schools-departments/data-science)?
