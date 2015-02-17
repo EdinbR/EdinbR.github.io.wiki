@@ -48,3 +48,4 @@
   * [Revolution Analytics](http://www.revolutionanalytics.com/r-user-group-sponsorship-program) — now applied for, can't reach "matrix"-level terms before March deadline.
   * [The Data Lab](http://www.thedatalab.com/)?
   * [UoE Data science department](http://www.ed.ac.uk/schools-departments/data-science)?
+  * Scottish Farr Institute?
