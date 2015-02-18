@@ -1,9 +1,9 @@
 1. Inaugural meeting
 	* **Day**: Wednesday 18th February, 2015!
 	* **Time**: 5pm to be clear of (some) work (and allow post-talk pub)
-	* **Venue**: S38 or S1, 7 George Square
+	* **Venue**: S1, 7 George Square
 	* **frequency**: 2nd Wednesday of the month
-	* **Marketing**: 31 followers of @EdinbR How to make that, say, 200?
+	* **Marketing**: 100 followers of @EdinbR How to make that, say, 300?
 	  * Video the meetings and put on Youtube?
               S1 has video facility
 	  * Combine with psych stats or other groups from time to time?
@@ -45,7 +45,7 @@
 	9. Local Packages
 	  * [umx](https://github.com/tbates/umx)
 3. Potential sponsors and partners:
-  * [Revolution Analytics](http://www.revolutionanalytics.com/r-user-group-sponsorship-program) — now applied for, can't reach "matrix"-level terms before March deadline.
+  * Have applied for [Revolution Analytics](http://www.revolutionanalytics.com/r-user-group-sponsorship-program), can't reach "matrix"-level terms before March deadline.
   * [The Data Lab](http://www.thedatalab.com/)?
   * [UoE Data science department](http://www.ed.ac.uk/schools-departments/data-science)?
-  * Scottish Farr Institute?
+  * [The Farr Institute](http://www.farrinstitute.org/centre/Scotland/3_About.html)?
