@@ -2,7 +2,8 @@ Welcome to the EdinbR.github.io wiki!
 
 ## Pages
 
-* [Topics for future meetings](https://github.com/EdinbR/EdinbR.github.io/wiki/Topics-for-future-meetings)
+* [[Topics for future meetings|Topics-for-future-meetings]]
+* [[Accounts]]
 
 ## Header image
 
