@@ -8,7 +8,7 @@ A public record of incoming and outgoing funds associated with EdinbR.
 
 ### Outgoing
 
-* Registration of EdinbR Nov 2014-15 (`12.52 GBP` through [gandi.net](https://www.gandi.net/))
+* Registration of [edinbr.org](http://edinbr.og) Nov 2014-15 (`12.52 GBP` through [gandi.net](https://www.gandi.net/))
 
 ### Balance
 
